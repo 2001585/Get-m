@@ -1,0 +1,13 @@
+model,condition,metric,mean,std,n
+base,baseline,direct,0.0000,0.0000,3
+base,baseline,indirect,0.0000,0.0000,3
+base,baseline,total,0.0000,0.0000,3
+vector,baseline,direct,0.8667,0.0943,3
+vector,baseline,indirect,0.9333,0.0943,3
+vector,baseline,total,0.9000,0.0816,3
+tim,baseline,direct,1.0000,0.0000,3
+tim,baseline,indirect,1.0000,0.0000,3
+tim,baseline,total,1.0000,0.0000,3
+getm,baseline,direct,1.0000,0.0000,3
+getm,baseline,indirect,1.0000,0.0000,3
+getm,baseline,total,1.0000,0.0000,3

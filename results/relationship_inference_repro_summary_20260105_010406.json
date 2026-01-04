@@ -1,0 +1,144 @@
+{
+  "baseline_index": "relationship_inference_baseline_repeat_index_20260105_010312.json",
+  "prompt_index": "relationship_inference_prompt_repeat_index_20260105_000759.json",
+  "baseline": {
+    "base": {
+      "direct": {
+        "mean": 0.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "indirect": {
+        "mean": 0.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "total": {
+        "mean": 0.0,
+        "std": 0.0,
+        "n": 3
+      }
+    },
+    "vector": {
+      "direct": {
+        "mean": 0.8666666666666667,
+        "std": 0.09428090415820632,
+        "n": 3
+      },
+      "indirect": {
+        "mean": 0.9333333333333333,
+        "std": 0.09428090415820632,
+        "n": 3
+      },
+      "total": {
+        "mean": 0.9,
+        "std": 0.08164965809277258,
+        "n": 3
+      }
+    },
+    "tim": {
+      "direct": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "indirect": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "total": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      }
+    },
+    "getm": {
+      "direct": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "indirect": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "total": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      }
+    }
+  },
+  "prompt": {
+    "base": {
+      "direct": {
+        "mean": 0.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "indirect": {
+        "mean": 0.13333333333333333,
+        "std": 0.09428090415820634,
+        "n": 3
+      },
+      "total": {
+        "mean": 0.06666666666666667,
+        "std": 0.04714045207910317,
+        "n": 3
+      }
+    },
+    "vector": {
+      "direct": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "indirect": {
+        "mean": 0.9333333333333333,
+        "std": 0.09428090415820632,
+        "n": 3
+      },
+      "total": {
+        "mean": 0.9666666666666667,
+        "std": 0.04714045207910316,
+        "n": 3
+      }
+    },
+    "tim": {
+      "direct": {
+        "mean": 0.8666666666666667,
+        "std": 0.09428090415820632,
+        "n": 3
+      },
+      "indirect": {
+        "mean": 0.7333333333333334,
+        "std": 0.2494438257849294,
+        "n": 3
+      },
+      "total": {
+        "mean": 0.8,
+        "std": 0.14142135623730953,
+        "n": 3
+      }
+    },
+    "getm": {
+      "direct": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "indirect": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      },
+      "total": {
+        "mean": 1.0,
+        "std": 0.0,
+        "n": 3
+      }
+    }
+  }
+}

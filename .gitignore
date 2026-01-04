@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/hf_cache/
+data/graph_db/
+data/vector_db/
+
+logs/
+lm_studio_client.log
+
+config/settings.json
+
+results/*
+!results/relationship_inference_repro_*
+
+results/archive_*/
+results/*_log_*.txt
+results/*_partial_results_*.json
+
+# Paper/PPT PDFs (keep local)
+그래프 기반 기억과 사후 사고의 통합 NPC 장기 기억력 향상 시스템(논문).pdf
+그래프 기반 기억과 사후 사고의 통합 NPC 장기 기억력 향상 시스템(PPT.pdf
